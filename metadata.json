@@ -1,0 +1,6 @@
+{
+  "name": "LifeTrack AI",
+  "description": "Personal AI productivity assistant for managing tasks, study plans, note summaries, schedules, and personalized AI recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
